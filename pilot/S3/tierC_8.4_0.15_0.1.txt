@@ -1,0 +1,13 @@
+S2 d=8.4 sigma=0.15 c=0.1: 8 neutral seeds, n0=0.100 M, h=0.25, contact x=4.58
+ z   dW_charge(NLPB)   linear-response part (from small lam)
+ +4   -1.690
+ +3   -0.947
+ +2   -0.412
+ -2   -0.299
+ -3   -0.573
+ -4   -0.822
+ odd/z (charging only) and even/z^2:
+ z=2: odd/z -0.0282   even/z^2 -0.0889
+ z=3: odd/z -0.0623   even/z^2 -0.0844
+ z=4: odd/z -0.1085   even/z^2 -0.0785
+MCPROF d=8.4 sigma=0.15 c=0.1: c3_NL(z=2,3,4) = 0.0070 0.0069 0.0068

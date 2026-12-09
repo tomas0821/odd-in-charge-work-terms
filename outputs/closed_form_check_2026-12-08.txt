@@ -1,0 +1,26 @@
+lz6 d=8.4 sigma=0.1 c=0.1: n0=0.102 M, grid 160x400
+  closed form, tier-C's own inhomogeneous G:  int rho_q G^3 = -0.04780;  c3^(0) = -(1/6) int = +0.00797
+  lam=0.05: phi2(centre) from NLPB = -0.02392  vs  +1/2 int rho_q G^3 = -0.02390  (-1/2 int = +0.02390)
+  lam=0.1: phi2(centre) from NLPB = -0.02392  vs  +1/2 int rho_q G^3 = -0.02390  (-1/2 int = +0.02390)
+  c3_NL(z=0.25) = +0.00813
+  c3_NL(z=0.5) = +0.00801
+  c3_NL(z=1.0) = +0.00795
+  closed form with bulk DH-sphere G: c3^(0) = +0.02258;   G_c(centre) inhom 1.824, bulk 1.946
+S2 d=6.6 sigma=0.05 c=0.1: n0=0.102 M, grid 160x400
+  closed form, tier-C's own inhomogeneous G:  int rho_q G^3 = -0.06540;  c3^(0) = -(1/6) int = +0.01090
+  lam=0.05: phi2(centre) from NLPB = -0.03278  vs  +1/2 int rho_q G^3 = -0.03270  (-1/2 int = +0.03270)
+  lam=0.1: phi2(centre) from NLPB = -0.03278  vs  +1/2 int rho_q G^3 = -0.03270  (-1/2 int = +0.03270)
+  c3_NL(z=0.25) = +0.01114
+  c3_NL(z=0.5) = +0.01097
+  c3_NL(z=1.0) = +0.01088
+  closed form with bulk DH-sphere G: c3^(0) = +0.01449;   G_c(centre) inhom 2.305, bulk 2.329
+S2 d=6.6 sigma=0.15 c=0.03: n0=0.030 M, grid 280x702
+  closed form, tier-C's own inhomogeneous G:  int rho_q G^3 = -0.06686;  c3^(0) = -(1/6) int = +0.01114
+  lam=0.05: phi2(centre) from NLPB = -0.03351  vs  +1/2 int rho_q G^3 = -0.03343  (-1/2 int = +0.03343)
+  lam=0.1: phi2(centre) from NLPB = -0.03350  vs  +1/2 int rho_q G^3 = -0.03343  (-1/2 int = +0.03343)
+  c3_NL(z=0.25) = +0.01139
+  c3_NL(z=0.5) = +0.01121
+  c3_NL(z=1.0) = +0.01114
+  closed form with bulk DH-sphere G: c3^(0) = +0.11721;   G_c(centre) inhom 2.117, bulk 2.502
+
+[exited with code 0]

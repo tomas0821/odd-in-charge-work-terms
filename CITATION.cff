@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the archived Zenodo record and the paper."
+title: "Data and code for: Odd-in-charge work terms of trace multivalent ions in the primitive-model double layer: the cubic term that Gaussian closures miss"
+type: dataset
+authors:
+  - family-names: Rojas
+    given-names: Tomas
+    orcid: "https://orcid.org/0000-0001-5745-4255"
+    affiliation: "Universidad de Costa Rica"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/tomas0821/odd-in-charge-work-terms"
+keywords:
+  - electric double layer
+  - Frumkin correction
+  - Monte Carlo simulation
+  - primitive model
+  - nonlinear Poisson-Boltzmann

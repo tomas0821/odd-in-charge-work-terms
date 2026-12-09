@@ -1,0 +1,13 @@
+share via nl234: 0.866 ± 0.022  chi 29.7/39
+share via nl34: 0.861 ± 0.021  chi 29.6/39
+share via nlmc: 0.857 ± 0.021  chi 29.3/39
+tier C c3(z) ratio z4/z2 (mean over states): 0.931  range 0.853 0.982
+model-free share at z=3 (anchor-referenced Delta): 0.807 ± 0.036  chi 29.3/39
+model-free share at z=4 (anchor-referenced Delta): 0.871 ± 0.024  chi 35.4/39
+share d=6.6: 0.863 ± 0.026 chi 11.9/19
+share d=8.4: 0.872 ± 0.038 chi 17.8/19
+share sigma=0.025: 0.871 ± 0.056 chi 5.3/9
+share sigma=0.05: 0.831 ± 0.043 chi 11.9/9
+share sigma=0.1: 0.868 ± 0.040 chi 1.6/9
+share sigma=0.15: 0.900 ± 0.046 chi 9.5/9
+without the anchor: share 0.869 ± 0.028  chi 36.8/39; resolved (>= 3σ) 31/40

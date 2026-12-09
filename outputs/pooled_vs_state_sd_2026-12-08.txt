@@ -1,0 +1,2 @@
+odd: pooled/state sd mean 1.19 median 1.08 (n = 160); expected under a common variance: mean 1.16 median 1.06
+even: pooled/state sd mean 1.16 median 1.08 (n = 120); expected under a common variance: mean 1.17 median 1.07

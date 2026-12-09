@@ -1,0 +1,22 @@
+S2 d=6.6 sigma=0.15 c=0.3: 8 neutral seeds; W0 wall0 +0.52, wallH +0.53
+closure       L(x_r)-L(mid)   F      F0
+  MPB5 /c   +2.518        0.441  0.520
+  MPB5 /s   +2.521        0.444  0.520
+  newF /c   +2.707        0.675  0.520
+  newF /s   +2.706        0.674  0.520
+  bulkF/c   +2.447        0.352  0.520
+  bulkF/s   +2.449        0.355  0.520
+
+ z   electrode    MC (s.e., n)          MPB band [min, max]   MPB5/c   MC outside band by
++1   repelling      +2.42 (0.01, 6)      [ +2.33,  +2.82]       +2.46   +0.00
+-1   attracting     -2.58 (0.04, 6)      [ -2.60,  -2.57]       -2.57   +0.00
++3   repelling      +6.89 (0.10, 6)      [ +6.27,  +9.11]       +7.05   +0.00
+-3   attracting     -7.86 (0.07, 6)      [ -8.41,  -7.14]       -8.06   +0.00
++4   repelling      +8.76 (0.13, 8)      [ +7.89, +12.58]       +9.17   +0.00
+-4   attracting    -10.25 (0.15, 8)      [-11.69,  -9.08]      -10.97   +0.00
+
+Scaling test (linear response: odd/z and even/z^2 constant in z):
+ z   odd/z (s.e.)       even/z^2 (s.e.)    | MPB5/c odd/z  even/z^2
+ 1   +2.498 (0.021)     -0.0785 (0.0243)   |   +2.518       -0.0563
+ 3   +2.458 (0.011)     -0.0540 (0.0083)   |   +2.518       -0.0563
+ 4   +2.376 (0.020)     -0.0466 (0.0069)   |   +2.518       -0.0563

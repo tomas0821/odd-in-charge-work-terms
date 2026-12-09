@@ -1,0 +1,22 @@
+{
+  "title": "Data and code for: Odd-in-charge work terms of trace multivalent ions in the primitive-model double layer: the cubic term that Gaussian closures miss",
+  "upload_type": "dataset",
+  "description": "Biased canonical Monte Carlo potentials of mean force for a trace multivalent ion (|z| = 1-4, diameters 6.6 and 8.4 Å) in a 1:1 primitive-model electrolyte between charged hard walls, with the simulation engine, the test-charge nonlinear Poisson-Boltzmann and modified Poisson-Boltzmann theory outputs, and the analysis, table and figure scripts that reproduce the numbers of the paper. Code: MIT licence (LICENSE). Data and text outputs: CC BY 4.0 (LICENSE-DATA.md). See README.md.",
+  "creators": [
+    {
+      "name": "Rojas, Tomas",
+      "affiliation": "Universidad de Costa Rica",
+      "orcid": "0000-0001-5745-4255"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "electric double layer",
+    "Frumkin correction",
+    "Monte Carlo simulation",
+    "primitive model",
+    "nonlinear Poisson-Boltzmann"
+  ],
+  "version": "1.0"
+}

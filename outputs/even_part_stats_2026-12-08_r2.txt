@@ -1,0 +1,14 @@
+W0 standard error: median 0.0122, range 0.0057-0.0238 kT
+sigma(e2): fit-only median 0.0142; incl W0 median 0.0159
+e2 - MPB5 (fit-only errors): wmean +0.0024 ± 0.0021; chi2 about 0 60.3/40; about mean 59.0/39; |pull|>3: 0
+e2 - MPB5 (incl W0): wmean +0.0027 ± 0.0023; chi2 about 0 48.9/40; about mean 47.6/39; |pull|>3: 0
+  sigma 0.15, d 8.4 group (5 states, fit-only): -0.0286 ± 0.0061 (4.7 sigma); x16 = -0.46 kT at z = 4
+  sigma 0.15, d 8.4 group (5 states, incl W0): -0.0289 ± 0.0068 (4.2 sigma); x16 = -0.46 kT at z = 4
+Appendix A: e2 - kappa^2-averaged MPB5 (incl W0): wmean +0.0019 ± 0.0023; chi2 about 0 35.5/40; about mean 34.8/39; |pull|>3: 0
+  |MPB5/s - MPB5/c|: mean 0.0045, max 0.0120; signed mean +0.0005
+z=3: MC - MPB5: wmean +0.0066 ± 0.0012; chi2 about 0 106.2/40; about mean 76.4/39; |pull|>3: 1 || MC - (MPB5 + NLPB increment): wmean +0.0013 ± 0.0012; chi2 about 0 69.3/40; about mean 68.2/39; |pull|>3: 0
+z=4: MC - MPB5: wmean +0.0113 ± 0.0010; chi2 about 0 305.1/40; about mean 168.5/39; |pull|>3: 11 || MC - (MPB5 + NLPB increment): wmean +0.0018 ± 0.0010; chi2 about 0 108.2/40; about mean 104.5/39; |pull|>3: 0
+NLPB e2 - MC e2 (NLPB shortfall): wmean +0.0117 ± 0.0023; chi2 about 0 90.9/40; about mean 65.3/39; |pull|>3: 1
+e4 MC grid wmean +0.00056 ± 0.00017; NLPB e4 mean +0.00058
+('6.6', '0.1', '0.1') e2 -0.1035 ± 0.0101 (fit-only 0.0074); e4 +0.00199 ± 0.00089
+('8.4', '0.1', '0.1') e2 -0.0881 ± 0.0122 (fit-only 0.0097); e4 +0.00165 ± 0.00093

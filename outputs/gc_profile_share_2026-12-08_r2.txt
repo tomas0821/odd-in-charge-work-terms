@@ -1,0 +1,6 @@
+NLPB on GC profiles, c3(z=3): share 0.890 ± 0.022 (chi2 31.8/39)
+NLPB on simulated profiles, c3(z=3): share 0.881 ± 0.022 (chi2 30.1/39)
+GC-/simulated-profile NLPB c3(z=3): mean 1.009, range 0.964-1.056
+('8.4', '0.1', '0.1') NLPB c3(z=3): GC profile 0.0078, simulated profile 0.0077 (z=2,3,4: [0.0079, 0.0077, 0.0075])
+('6.6', '0.05', '0.1') NLPB c3(z=3): GC profile 0.0104, simulated profile 0.0104 (z=2,3,4: [0.0108, 0.0104, 0.0099])
+('6.6', '0.15', '0.03') NLPB c3(z=3): GC profile 0.0110, simulated profile 0.0109 (z=2,3,4: [0.0111, 0.0109, 0.0106])

@@ -1,0 +1,17 @@
+== far_field_odd.py
+cavity - psi at x1 (odd, per unit z): median 0.0100, weighted-ish mean 0.0114, range -0.0007..0.0270
+|z|=1.0: odd resid wmean +0.0098; predicted z*eps wmean +0.0114; resid - z*eps -0.0016 ± 0.0017
+|z|=3.0: odd resid wmean +0.0115; predicted z*eps wmean +0.0317; resid - z*eps -0.0202 ± 0.0060
+|z|=4.0: odd resid wmean +0.0048; predicted z*eps wmean +0.0454; resid - z*eps -0.0406 ± 0.0084
+== c3_profile_tail.py
+('6.6', '0.1', '0.1') anchored weighted x1=28.8:  [0.00403 0.00259 0.00131 0.00069 0.00113 0.00136] contact 0.0126 | 1-2A 0.0126 | 3-4A 0.0113 | 6-8A 0.0081 | 10-12A 0.0055
+('6.6', '0.1', '0.1') unweighted unanch x1=28.8:  [ 4.01e-03  3.28e-03  1.59e-03  4.80e-04  8.20e-04 -3.00e-05] contact 0.0111 | 1-2A 0.0112 | 3-4A 0.0103 | 6-8A 0.0073 | 10-12A 0.0056
+('8.4', '0.1', '0.1') anchored weighted x1=28.8:  [ 0.00372  0.00229  0.00144  0.00061  0.00036 -0.00011] contact 0.0097 | 1-2A 0.0099 | 3-4A 0.0085 | 6-8A 0.0072 | 10-12A 0.0045
+('8.4', '0.1', '0.1') unweighted unanch x1=28.8:  [ 0.00378  0.0031   0.00201  0.00088  0.00051 -0.00019] contact 0.0103 | 1-2A 0.0103 | 3-4A 0.0089 | 6-8A 0.0078 | 10-12A 0.0042
+== lateral_r3_estimate.py
+('8.4', '0.15', '0.3') L=63.1  DH 0.0077  GC-derivative 0.0002  MC dphi1/dsigma 0.0009  (phi0 GC 87, MC 164, DH 490)
+('8.4', '0.15', '0.6') L=51.0  DH 0.0071  GC-derivative 0.0003  MC dphi1/dsigma 0.0013  (phi0 GC 72, MC 145, DH 342)
+DH bulk: 0.0064-0.0114 kT/e^2, median 0.0087; at z=4: up to 0.182 kT
+GC derivative: 0.0000-0.0040 kT/e^2, median 0.0009; at z=4: up to 0.064 kT
+MC dphi1/dsigma: 0.0002-0.0036 kT/e^2, median 0.0014; at z=4: up to 0.057 kT
+8.4/0.1/0.1: predicted change of even/z^2 for L x1.5: DH -0.0063, GC -0.0002, MC -0.0004; measured -0.0047 +- 0.0142
