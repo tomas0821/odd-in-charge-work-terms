@@ -3,8 +3,9 @@
 Tomas Rojas (ORCID 0000-0001-5745-4255), Centro de Investigación en Ciencia e Ingeniería de Materiales (CICIMA) and Sede de
 Occidente, Universidad de Costa Rica. Paper submitted to Molecular Physics.
 
-Archived on Zenodo from the GitHub repository https://github.com/tomas0821/odd-in-charge-work-terms. The DOI is on the Zenodo
-record and in the paper's data availability statement.
+Archived on Zenodo from the GitHub repository https://github.com/tomas0821/odd-in-charge-work-terms:
+- version 1.0, as submitted with the paper: https://doi.org/10.5281/zenodo.25027403;
+- all versions (concept DOI): https://doi.org/10.5281/zenodo.25027402.
 
 Licences:
 - code (`pilot/*.py`): MIT, see `LICENSE`;
