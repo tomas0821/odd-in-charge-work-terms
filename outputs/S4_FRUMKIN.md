@@ -4,7 +4,7 @@ Sampling filter: enrich1. GC from the salt closest-approach plane x2 = 1.75 A at
 
 ## 1. GC under-binding and its decomposition (z = 3 and 4, model-free)
 
-| d | σ | c | c_mid | φ2_GC | ⟨ψ_GC⟩win | ⟨ψ_MC⟩win | φ1 | W−W0 (3) | GC (3) | Δ(3) | W−W0 (4) | GC (4) | Δ(4) | Δ(4): mean-pot | cubic | even | cubic/|even| | W0 | Δ(4) incl W0 | Δ(4) vs zφ2, incl W0 |
+| d | σ | c | c_mid | φ2_GC | ⟨ψ_GC⟩win | ⟨ψ_MC⟩win | φ1 | W−W0 (3) | GC (3) | Δ(3) | W−W0 (4) | GC (4) | Δ(4) | Δ(4): mean-pot | cubic | even | cubic/abs(even) | W0 | Δ(4) incl W0 | Δ(4) vs zφ2, incl W0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 6.6 | 0.025 | 0.03 | 0.031 | −2.05 | −1.81 | -1.77 | 1.844 | -5.36 ± 0.09 | -5.44 | +0.08 | -6.77 ± 0.12 | -7.25 | +0.48 | -0.13 | +0.76 | -0.16 | 4.84 | +0.02 | +0.51 | +1.47 |
 | 6.6 | 0.025 | 0.06 | 0.061 | −1.56 | −1.32 | -1.29 | 1.382 | -3.71 ± 0.09 | -3.96 | +0.25 | -4.73 ± 0.12 | -5.28 | +0.56 | -0.24 | +0.63 | +0.20 | (even > 0) | +0.02 | +0.58 | +1.53 |
@@ -69,7 +69,7 @@ Sampling filter: enrich1. GC from the salt closest-approach plane x2 = 1.75 A at
 ### (i) Cubic contribution in Fawcett's convention (relative reduction of |z_eff| vs nominal |z_O|)
 
 - d = 6.6 (3+/2+): cubic term lowers |z_eff| by 2.3% (median; range 1.4%–5.3%); σ ≥ 0.1: 1.4%–2.3%.
-- d = 8.4 (4−/3−): cubic term lowers |z_eff| by 3.6% (median; range 1.0%–7.4%); σ ≥ 0.1: 1.6%–4.3%.
+- d = 8.4 (3−/4−): cubic term lowers |z_eff| by 3.6% (median; range 1.0%–7.4%); σ ≥ 0.1: 1.6%–4.3%.
 - Fawcett (CMP 2005) reports z_eff about 30 % below nominal for Co(NH3)6 3+ on Hg; the primitive-model cubic term is a partial contribution.
 
 ### (ii) Frumkin–Petrii slope at fixed σ (c = 0.03–0.6 M), z_FP = −d ln j / d φ2_GC (GC world: see reference column)
@@ -82,10 +82,10 @@ ln j is curved in φ2 over 0.03–0.6 M, so slopes are given separately for 0.03
 | 6.6 | 3+/2+ | 0.05 | 3.25 ± 0.07 | 2.98 | +0.27 | 2.91 ± 0.06 | 2.91 | +0.00 | 3.9 | +3.4 | 3.29 | 3.34 | 2.92 |
 | 6.6 | 3+/2+ | 0.1 | 3.09 ± 0.07 | 2.98 | +0.12 | 2.99 ± 0.05 | 2.91 | +0.08 | 0.5 | +1.3 | 3.13 | 3.10 | 2.75 |
 | 6.6 | 3+/2+ | 0.15 | 3.14 ± 0.07 | 2.98 | +0.16 | 3.02 ± 0.04 | 2.92 | +0.10 | 0.8 | +1.5 | 3.16 | 3.19 | 2.77 |
-| 8.4 | 4−/3− | 0.025 | 3.01 ± 0.16 | 2.93 | +0.08 | 2.57 ± 0.17 | 2.73 | -0.15 | 3.7 | +2.5 | 3.08 | 3.20 | 2.86 |
-| 8.4 | 4−/3− | 0.05 | 3.23 ± 0.12 | 2.93 | +0.30 | 2.91 ± 0.11 | 2.73 | +0.19 | 1.2 | +1.9 | 3.27 | 3.30 | 2.65 |
-| 8.4 | 4−/3− | 0.1 | 3.47 ± 0.11 | 2.94 | +0.53 | 2.92 ± 0.09 | 2.74 | +0.17 | 3.6 | +3.2 | 3.48 | 3.46 | 2.84 |
-| 8.4 | 4−/3− | 0.15 | 3.44 ± 0.11 | 2.95 | +0.50 | 2.98 ± 0.08 | 2.76 | +0.22 | 2.8 | +2.8 | 3.48 | 3.57 | 2.74 |
+| 8.4 | 3−/4− | 0.025 | 3.01 ± 0.16 | 2.93 | +0.08 | 2.57 ± 0.17 | 2.73 | -0.15 | 3.7 | +2.5 | 3.08 | 3.20 | 2.86 |
+| 8.4 | 3−/4− | 0.05 | 3.23 ± 0.12 | 2.93 | +0.30 | 2.91 ± 0.11 | 2.73 | +0.19 | 1.2 | +1.9 | 3.27 | 3.30 | 2.65 |
+| 8.4 | 3−/4− | 0.1 | 3.47 ± 0.11 | 2.94 | +0.53 | 2.92 ± 0.09 | 2.74 | +0.17 | 3.6 | +3.2 | 3.48 | 3.46 | 2.84 |
+| 8.4 | 3−/4− | 0.15 | 3.44 ± 0.11 | 2.95 | +0.50 | 2.98 ± 0.08 | 2.76 | +0.22 | 2.8 | +2.8 | 3.48 | 3.57 | 2.74 |
 
 ## 2b. Contact kinetic factor (pilot states): eq. (F) with the fitted c3; model-free check; equivalent potential shift
 

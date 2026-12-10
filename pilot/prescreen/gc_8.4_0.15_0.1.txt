@@ -1,0 +1,13 @@
+GC d=8.4 sigma=0.15 c=0.1: psi0=4.21, h=0.25, Smax=40, contact x=4.58
+ z   dW_charge(NLPB)   linear-response part (from small lam)
+ +4   -1.672
+ +3   -0.935
+ +2   -0.406
+ -2   -0.291
+ -3   -0.552
+ -4   -0.781
+ odd/z (charging only) and even/z^2:
+ z=2: odd/z -0.0289   even/z^2 -0.0871
+ z=3: odd/z -0.0639   even/z^2 -0.0826
+ z=4: odd/z -0.1113   even/z^2 -0.0767
+PRESCREEN d=8.4 sigma=0.15 c=0.1: c3_NL(z=2,3,4) = 0.0072 0.0071 0.0070  odd deficit z=4: 0.445 kT

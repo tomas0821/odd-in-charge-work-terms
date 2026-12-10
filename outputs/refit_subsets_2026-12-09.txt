@@ -1,0 +1,33 @@
+Box geometry and Q_wall for the analysed states with Q_wall < 15 e:
+  ('6.6', '0.025', '0.1'): H 128.6  L 88.0  Q_wall 12.09 e  bulk pairs ~63
+  ('6.6', '0.025', '0.3'): H 79.8  L 64.5  Q_wall 6.49 e  bulk pairs ~63
+  ('6.6', '0.025', '0.6'): H 60.3  L 52.5  Q_wall 4.30 e  bulk pairs ~64
+  ('6.6', '0.05', '0.3'): H 79.8  L 64.5  Q_wall 12.99 e  bulk pairs ~62
+  ('6.6', '0.05', '0.6'): H 60.3  L 52.5  Q_wall 8.59 e  bulk pairs ~64
+  ('8.4', '0.025', '0.1'): H 132.2  L 86.8  Q_wall 11.76 e  bulk pairs ~61
+  ('8.4', '0.025', '0.3'): H 83.4  L 63.1  Q_wall 6.21 e  bulk pairs ~60
+  ('8.4', '0.025', '0.6'): H 63.9  L 51.0  Q_wall 4.06 e  bulk pairs ~64
+  ('8.4', '0.05', '0.3'): H 83.4  L 63.1  Q_wall 12.43 e  bulk pairs ~61
+  ('8.4', '0.05', '0.6'): H 63.9  L 51.0  Q_wall 8.11 e  bulk pairs ~63
+
+baseline (40 states)                             n=40 resolved 34/40 | p 1.89 (95% 1.66-2.15; scaled 1.64-2.18) chi2min 111.1/89 chi2(p=2) 111.8 chi2(p=1) 202.0 | share 0.866 ± 0.022 (chi2 29.7/39; s=1: 58.6) | e2-MPB5 +0.0027 ± 0.0023 chi2 49/40 | e4 0.00056 ± 0.00017 (NL 0.00058) | NLe2-MCe2 +0.0117 ± 0.0023 (29) | z=4 chi2 MPB5 305, hybrid 108 /40
+B1: exclude Q_wall < 8 e (4 states out)          n=36 resolved 32/36 | p 1.88 (95% 1.65-2.14; scaled 1.62-2.17) chi2min 99.7/81 chi2(p=2) 100.6 chi2(p=1) 185.6 | share 0.868 ± 0.022 (chi2 26.2/35; s=1: 53.2) | e2-MPB5 +0.0026 ± 0.0024 chi2 47/36 | e4 0.00062 ± 0.00018 (NL 0.00065) | NLe2-MCe2 +0.0132 ± 0.0024 (28) | z=4 chi2 MPB5 282, hybrid 98 /36
+B1: exclude Q_wall < 10 e (6 states out)         n=34 resolved 31/34 | p 1.88 (95% 1.65-2.15; scaled 1.62-2.18) chi2min 98.1/77 chi2(p=2) 98.8 chi2(p=1) 183.8 | share 0.867 ± 0.022 (chi2 24.4/33; s=1: 51.6) | e2-MPB5 +0.0018 ± 0.0025 chi2 42/34 | e4 0.00071 ± 0.00019 (NL 0.00069) | NLe2-MCe2 +0.0147 ± 0.0025 (28) | z=4 chi2 MPB5 279, hybrid 97 /34
+B1: exclude Q_wall < 13 e (10 states out)        n=30 resolved 28/30 | p 1.83 (95% 1.59-2.10; scaled 1.56-2.14) chi2min 84.2/67 chi2(p=2) 85.7 chi2(p=1) 154.6 | share 0.860 ± 0.023 (chi2 19.6/29; s=1: 47.3) | e2-MPB5 -0.0002 ± 0.0028 chi2 36/30 | e4 0.00090 ± 0.00021 (NL 0.00075) | NLe2-MCe2 +0.0188 ± 0.0028 (27) | z=4 chi2 MPB5 255, hybrid 90 /30
+B1: exclude all 0.6 M states (8 out)             n=32 resolved 29/32 | p 1.88 (95% 1.66-2.14; scaled 1.62-2.18) chi2min 95.7/73 chi2(p=2) 96.5 chi2(p=1) 183.3 | share 0.865 ± 0.022 (chi2 24.2/31; s=1: 52.5) | e2-MPB5 +0.0026 ± 0.0025 chi2 41/32 | e4 0.00075 ± 0.00019 (NL 0.00069) | NLe2-MCe2 +0.0138 ± 0.0025 (25) | z=4 chi2 MPB5 314, hybrid 98 /32
+
+W3: odd-z runs: measured cmid shift and implied corrections
+  expected dln c (odd |z|): 0.81% mean (0.77-0.86%)
+  implied shift of odd/z at |z| = 1, 3: mean -0.0061, range -0.0084 to -0.0017 kT/e
+  implied shift of even/z^2 at |z| = 1: -0.0001 (-0.0010 to +0.0008); at |z| = 3: +0.0004 (-0.0000 to +0.0006)
+W3: odd-|z| data corrected to the even-|z| bulk c n=40 resolved 34/40 | p 2.10 (95% 1.85-2.38; scaled 1.82-2.41) chi2min 108.8/89 chi2(p=2) 109.3 chi2(p=1) 235.1 | share 0.866 ± 0.022 (chi2 29.6/39; s=1: 58.6) | e2-MPB5 +0.0023 ± 0.0023 chi2 49/40 | e4 0.00058 ± 0.00017 (NL 0.00058) | NLe2-MCe2 +0.0121 ± 0.0023 (29) | z=4 chi2 MPB5 305, hybrid 108 /40
+  dphi1/dln c, MC anchor finite difference vs GC (window centre): median MC/GC = 0.95; MC range -0.95 to -0.20, GC range -0.99 to -0.21
+   ('6.6', '0.1', '0.1'): MC -0.802, GC -0.922
+   ('8.4', '0.1', '0.1'): MC -0.800, GC -0.909
+  measured cmid(odd |z|)/cmid(even |z|) - 1 over 40 states: weighted mean +0.88% ± 0.10%; unweighted mean +0.90%
+W3 variant: MC finite-difference dphi1/dlnc      n=40 resolved 34/40 | p 2.08 (95% 1.84-2.36; scaled 1.81-2.40) chi2min 109.1/89 chi2(p=2) 109.5 chi2(p=1) 233.0 | share 0.866 ± 0.022 (chi2 29.6/39; s=1: 58.7) | e2-MPB5 +0.0023 ± 0.0023 chi2 49/40 | e4 0.00058 ± 0.00017 (NL 0.00058) | NLe2-MCe2 +0.0121 ± 0.0023 (29) | z=4 chi2 MPB5 305, hybrid 108 /40
+W3 variant: measured grid-mean dln c 0.88%       n=40 resolved 34/40 | p 2.11 (95% 1.86-2.39; scaled 1.84-2.43) chi2min 108.9/89 chi2(p=2) 109.6 chi2(p=1) 237.8 | share 0.866 ± 0.022 (chi2 29.6/39; s=1: 58.6) | e2-MPB5 +0.0023 ± 0.0023 chi2 49/40 | e4 0.00058 ± 0.00017 (NL 0.00058) | NLe2-MCe2 +0.0121 ± 0.0023 (29) | z=4 chi2 MPB5 305, hybrid 108 /40
+W3 variant: half the GC derivative               n=40 resolved 34/40 | p 1.99 (95% 1.76-2.26; scaled 1.73-2.29) chi2min 109.2/89 chi2(p=2) 109.2 chi2(p=1) 217.3 | share 0.866 ± 0.022 (chi2 29.6/39; s=1: 58.6) | e2-MPB5 +0.0023 ± 0.0023 chi2 49/40 | e4 0.00058 ± 0.00017 (NL 0.00058) | NLe2-MCe2 +0.0121 ± 0.0023 (29) | z=4 chi2 MPB5 305, hybrid 108 /40
+  c3 change from the W3 correction (GC derivative): mean +0.00000, range -0.00009 to +0.00002; in s.e. units mean +0.00, max |.| 0.06
+   ('6.6', '0.1', '0.1'): c3 0.0135 -> 0.0134
+   ('8.4', '0.1', '0.1'): c3 0.0098 -> 0.0097

@@ -1,0 +1,4 @@
+c3^(0), simulated profiles        : share 0.915 ± 0.023 (chi2 32.8/39)
+c3^(0), GC profiles (nominal c)   : share 0.924 ± 0.023 (chi2 34.3/39)
+NLPB c3(z=2) only                 : share 0.906 ± 0.023 (chi2 31.5/39)
+NLPB c3(z=4) only                 : share 0.853 ± 0.021 (chi2 29.8/39)

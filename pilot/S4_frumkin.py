@@ -15,7 +15,7 @@ Conventions (stated in the paper):
            L = (1-a) W(zO) + a W(zR) (with W0), s = +1 for a cation couple (zR = zO - 1), -1 for an anion couple (zR = zO + 1).
            GC world in the same convention (phi2 at x2, work terms over the contact window) gives z_FP slightly below zO
            (reported per sigma as the reference column).
-  * Couples: 3+/2+ at d = 6.6 (Co/Ru(NH3)6 size), 4-/3- at d = 8.4 (Fe(CN)6 size). z values not simulated (z = 2 off the 0.1 M grid)
+  * Couples: 3+/2+ at d = 6.6 (Co/Ru(NH3)6 size), 3-/4- at d = 8.4 (Fe(CN)6 size). z values not simulated (z = 2 off the 0.1 M grid)
     come from the per-state fits odd/z = phi1 - c3 z^2 (anchored) and even/z^2 = e2 + e4 z^2; measured z = 3, 4 are also given model-free.
   * Reaction zone (pilot states): rate integrated over distance with kappa_el ~ exp[-a (x - x_r)], a = 1/A, vs contact.
 writes S4_FRUMKIN.md"""
@@ -101,7 +101,7 @@ def wdiff_mf(key, z):
 L = ["# S4 Frumkin numbers on the S2 grid (attracting electrode; conventions in S4_frumkin.py docstring)", "",
      f"Sampling filter: {MODE}. GC from the salt closest-approach plane x2 = {X2} A at the MC mid-box concentration; alpha = {AL}.", "",
      "## 1. GC under-binding and its decomposition (z = 3 and 4, model-free)", "",
-     "| d | σ | c | c_mid | φ2_GC | ⟨ψ_GC⟩win | ⟨ψ_MC⟩win | φ1 | W−W0 (3) | GC (3) | Δ(3) | W−W0 (4) | GC (4) | Δ(4) | Δ(4): mean-pot | cubic | even | cubic/|even| | W0 | Δ(4) incl W0 | Δ(4) vs zφ2, incl W0 |",
+     "| d | σ | c | c_mid | φ2_GC | ⟨ψ_GC⟩win | ⟨ψ_MC⟩win | φ1 | W−W0 (3) | GC (3) | Δ(3) | W−W0 (4) | GC (4) | Δ(4) | Δ(4): mean-pot | cubic | even | cubic/abs(even) | W0 | Δ(4) incl W0 | Δ(4) vs zφ2, incl W0 |",
      "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 R = {}
 for key in CLAIM:
@@ -146,7 +146,7 @@ for d in ("6.6", "8.4"):
 
 # z_eff (i): cubic contribution, Fawcett convention
 G += ["", "## 2. Effective charge", "", "### (i) Cubic contribution in Fawcett's convention (relative reduction of |z_eff| vs nominal |z_O|)", ""]
-CP = {"6.6": (3, 2, +1, "3+/2+"), "8.4": (3, 4, -1, "4−/3−")}
+CP = {"6.6": (3, 2, +1, "3+/2+"), "8.4": (3, 4, -1, "3−/4−")}
 for d in ("6.6", "8.4"):
     zo, zr, sgn, lab = CP[d]; out = []
     for key in [k for k in CLAIM if k[0] == d]:

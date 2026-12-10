@@ -4,8 +4,13 @@ Tomas Rojas (ORCID 0000-0001-5745-4255), Centro de Investigación en Ciencia e I
 Occidente, Universidad de Costa Rica. Paper submitted to Molecular Physics.
 
 Archived on Zenodo from the GitHub repository https://github.com/tomas0821/odd-in-charge-work-terms:
-- version 1.0, as submitted with the paper: https://doi.org/10.5281/zenodo.25027403;
+- version 1.1, as submitted with the paper: DOI assigned on release (see the Zenodo record);
+- version 1.0: https://doi.org/10.5281/zenodo.25027403;
 - all versions (concept DOI): https://doi.org/10.5281/zenodo.25027402.
+
+Changes in 1.1 (pre-submission review, 2026-12-09): new check scripts and their outputs (listed below); corrected labels and
+interval definitions in `S4_analyse.py` and `S4_frumkin.py` (no number changes); `make_tables.py` writes the revised
+Supplementary Material; `pilot/prescreen/` (GC-profile NLPB values) is now included.
 
 Licences:
 - code (`pilot/*.py`): MIT, see `LICENSE`;
@@ -27,8 +32,9 @@ Licences:
   - the box (`H`, `L`, `npair`), the state (`sig`, `c`, `zt`, `dt`, `ds`), the sweep counts (`nsw`, `nwl`, `npre`) and the measured mid-box concentration `cmid`;
   - further arrays the analysis uses (potential moments `pm`, `pe`, `pl`, `ple`), which `prod5.py` writes and `S4_analyse.py` reads.
 - `pilot/S3/` holds the theory outputs per state: `tierC_*` (test-charge NLPB, from `nlpb_mc.py`) and `tierB_*` (profile-evaluated MPB5).
-- `pilot/*.py` holds the simulation engine (`edlmc2–5.py`, `prod5.py`), the analysis (`S4_analyse.py`, `S4_frumkin.py`, `even_part_stats.py`, `share_subgroups.py`, `pooled_vs_state_sd.py`, `far_field_odd.py`, `c3_profile_tail.py`, `lateral_r3_estimate.py`, `gc_profile_share.py`, `closed_form_*.py`), the NLPB solvers (`nlpb*.py`) and the figure and table builders (`make_figures.py`, `make_tables.py`, `make_graphical_abstract.py`). The full list is in `MANIFEST_scripts.txt`.
-- `outputs/` holds the text outputs that the paper's numbers are quoted from (`S4_RESULTS.md`, `S4_FRUMKIN.md`, `*_2026-12-08*.txt`).
+- `pilot/*.py` holds the simulation engine (`edlmc2–5.py`, `prod5.py`), the analysis (`S4_analyse.py`, `S4_frumkin.py`, `even_part_stats.py`, `share_subgroups.py`, `pooled_vs_state_sd.py`, `far_field_odd.py`, `c3_profile_tail.py`, `lateral_r3_estimate.py`, `gc_profile_share.py`, `closed_form_*.py`), the checks added in 1.1 (`e2_linear.py`, `e2_compare.py`, `e2_extra.py`: exact linear-response z² term versus MPB5; `refit_subsets.py`: odd-|z| salt correction and low-wall-charge subsets; `c30_grid.py`, `c30_share.py`: weak-coupling c3 over the grid; `nlpb_trap_check.py`: NLPB charging-step error; `b4_profile_bias.py`: cavity bias in the z = 0 profiles; `fixedE_path.py`: Frumkin–Petrii slopes at fixed electrode potential), the NLPB solvers (`nlpb*.py`) and the figure and table builders (`make_figures.py`, `make_tables.py`, `make_graphical_abstract.py`). The full list is in `MANIFEST_scripts.txt`.
+- `pilot/prescreen/` holds NLPB on analytic Gouy–Chapman profiles (`PRESCREEN.md`, `gc_*.txt`).
+- `outputs/` holds the text outputs that the paper's numbers are quoted from (`S4_RESULTS.md`, `S4_FRUMKIN.md`, `*_2026-12-08*.txt`, and the 1.1 checks `*_2026-12-09.txt`).
 - `SHA256SUMS` holds a checksum for every file.
 
 ## Reproducing the paper's numbers and figures
@@ -39,5 +45,10 @@ Python 3.12 with numpy 2.5, numba 0.68, scipy 1.18 and matplotlib 3.11. Run the 
     python make_tables.py       # Table 1 and the Supplementary Material (../manuscript/)
     python make_figures.py      # Figures 1–5 (../figures/)
     python make_graphical_abstract.py
+    # checks added in 1.1 (outputs in ../outputs/*_2026-12-09.txt)
+    python e2_linear.py > e2_linear.txt && python e2_compare.py e2_linear.txt && python e2_extra.py e2_linear.txt
+    python refit_subsets.py; python c30_grid.py > c30_grid.txt && python c30_share.py c30_grid.txt
+    python nlpb_trap_check.py lz6 8.4 0.1 0.1; python fixedE_path.py
+    python b4_profile_bias.py S2 8.4 0.15 0.6     # likewise for the other states in outputs/b4_profile_bias_2026-12-09.txt
 
 To run new simulations, use `prod5.py` (the parameters are in SM Table S4). Each run builds its own Wang–Landau bias, then freezes it for production.

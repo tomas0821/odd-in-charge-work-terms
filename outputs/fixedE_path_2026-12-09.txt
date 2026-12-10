@@ -1,0 +1,12 @@
+6.6 3/2 sigma(0.03 M) = 0.05: fixed sigma                sigma over 0.03-0.1 M = 0.050-0.050  z(MC) 3.27  z(no cubic) 3.35  z(GC) 2.98  MC-GC +0.29
+6.6 3/2 sigma(0.03 M) = 0.05: fixed E, C_i = 20 uF/cm2   sigma over 0.03-0.1 M = 0.050-0.055  z(MC) 3.35  z(no cubic) 3.45  z(GC) 3.08  MC-GC +0.27
+6.6 3/2 sigma(0.03 M) = 0.05: fixed E, C_i = 40 uF/cm2   sigma over 0.03-0.1 M = 0.050-0.058  z(MC) 3.44  z(no cubic) 3.54  z(GC) 3.18  MC-GC +0.26
+6.6 3/2 sigma(0.03 M) = 0.1: fixed sigma                sigma over 0.03-0.1 M = 0.100-0.100  z(MC) 3.13  z(no cubic) 3.14  z(GC) 2.98  MC-GC +0.16
+6.6 3/2 sigma(0.03 M) = 0.1: fixed E, C_i = 20 uF/cm2   sigma over 0.03-0.1 M = 0.100-0.106  z(MC) 3.19  z(no cubic) 3.21  z(GC) 3.07  MC-GC +0.13
+6.6 3/2 sigma(0.03 M) = 0.1: fixed E, C_i = 40 uF/cm2   sigma over 0.03-0.1 M = 0.100-0.110  z(MC) 3.25  z(no cubic) 3.27  z(GC) 3.15  MC-GC +0.10
+8.4 3/4 sigma(0.03 M) = 0.05: fixed sigma                sigma over 0.03-0.1 M = 0.050-0.050  z(MC) 4.19  z(no cubic) 4.27  z(GC) 3.93  MC-GC +0.26
+8.4 3/4 sigma(0.03 M) = 0.05: fixed E, C_i = 20 uF/cm2   sigma over 0.03-0.1 M = 0.050-0.055  z(MC) 4.33  z(no cubic) 4.43  z(GC) 4.12  MC-GC +0.21
+8.4 3/4 sigma(0.03 M) = 0.05: fixed E, C_i = 40 uF/cm2   sigma over 0.03-0.1 M = 0.050-0.058  z(MC) 4.47  z(no cubic) 4.58  z(GC) 4.31  MC-GC +0.16
+8.4 3/4 sigma(0.03 M) = 0.1: fixed sigma                sigma over 0.03-0.1 M = 0.100-0.100  z(MC) 4.45  z(no cubic) 4.45  z(GC) 3.94  MC-GC +0.51
+8.4 3/4 sigma(0.03 M) = 0.1: fixed E, C_i = 20 uF/cm2   sigma over 0.03-0.1 M = 0.100-0.106  z(MC) 4.58  z(no cubic) 4.59  z(GC) 4.09  MC-GC +0.48
+8.4 3/4 sigma(0.03 M) = 0.1: fixed E, C_i = 40 uF/cm2   sigma over 0.03-0.1 M = 0.100-0.110  z(MC) 4.70  z(no cubic) 4.72  z(GC) 4.24  MC-GC +0.45

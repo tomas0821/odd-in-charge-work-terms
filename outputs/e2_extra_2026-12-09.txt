@@ -1,0 +1,15 @@
+(1) subgroups
+  sigma <= 0.05 (20)   MC - lin: wmean +0.0014 ± 0.0032 (+0.4 s.e.), chi2 about 0 13.2/20 (p 0.871) | MC - MPB5: wmean +0.0108 ± 0.0032 (+3.4 s.e.), chi2 about 0 19.9/20 (p 0.465)
+  sigma >= 0.1 (20)    MC - lin: wmean -0.0257 ± 0.0033 (-7.7 s.e.), chi2 about 0 76.7/20 (p 0.000) | MC - MPB5: wmean -0.0061 ± 0.0033 (-1.8 s.e.), chi2 about 0 29.0/20 (p 0.087)
+  sigma 0.1 (10)       MC - lin: wmean -0.0201 ± 0.0047 (-4.3 s.e.), chi2 about 0 27.5/10 (p 0.002) | MC - MPB5: wmean +0.0003 ± 0.0047 (+0.1 s.e.), chi2 about 0 6.8/10 (p 0.742)
+  sigma 0.15 (10)      MC - lin: wmean -0.0315 ± 0.0048 (-6.6 s.e.), chi2 about 0 49.2/10 (p 0.000) | MC - MPB5: wmean -0.0126 ± 0.0048 (-2.6 s.e.), chi2 about 0 22.2/10 (p 0.014)
+  all (40)             MC - lin: wmean -0.0116 ± 0.0023 (-5.0 s.e.), chi2 about 0 89.8/40 (p 0.000) | MC - MPB5: wmean +0.0027 ± 0.0023 (+1.2 s.e.), chi2 about 0 48.9/40 (p 0.157)
+(2) MPB5 u2 on analytic GC profiles
+  GC profiles, nominal c: MPB5(GC) - MPB5(MC profiles) mean +0.0012 (range -0.0041..+0.0068); MC e2 - MPB5(GC): wmean +0.0016 ± 0.0023 (+0.7 s.e.), chi2 about 0 51.6/40 (p 0.103); positive 23/40; |pull|>3 0
+     sigma 0.15 / d 8.4 group: wmean -0.0305 ± 0.0068 (-4.5 s.e.), chi2 about 0 20.6/5 (p 0.001)
+  GC profiles, measured cmid: MPB5(GC) - MPB5(MC profiles) mean +0.0019 (range -0.0040..+0.0059); MC e2 - MPB5(GC): wmean +0.0008 ± 0.0023 (+0.3 s.e.), chi2 about 0 52.0/40 (p 0.097); positive 23/40; |pull|>3 0
+     sigma 0.15 / d 8.4 group: wmean -0.0310 ± 0.0068 (-4.5 s.e.), chi2 about 0 21.4/5 (p 0.001)
+(3) hybrid residual at z = 4 (MC even/z^2 - [MPB5 + NLPB increment]) by group
+  sigma 0.15, d 8.4: wmean -0.0165 ± 0.0028 (-5.9 s.e.), chi2 35.5/5, max |pull| 2.9
+  other 35: wmean +0.0044 ± 0.0010 (+4.2 s.e.), chi2 72.6/35, max |pull| 2.7
+  all: max |pull| 2.90; pulls > 2: 10/40

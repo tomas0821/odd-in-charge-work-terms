@@ -144,7 +144,7 @@ def tierB(d, s, c):
 
 L = [f"# S4 results (plan §12 rules; sampling filter mode: {MODE})", ""]
 L.append(f"Sampling filter ({MODE}) dropped {len(NDROP)} runs:")
-L += [f"- {os.path.basename(f)}" for f in NDROP] + [""]
+L += [""] + [f"- {os.path.basename(f)}" for f in NDROP] + [""]
 L.append("| d | σ | c (M) | n(z=0,…) | c3 MC ± se | c3/se | c3 no-anchor ± se | c3 tier C (matched) | even/z² MC | tier C | MPB5 (tier B) | far-field χ²/dof |")
 L.append("|---" * 12 + "|")
 R = []
@@ -172,7 +172,7 @@ for key in sorted(S, key=lambda k: (k[0], float(k[1]), float(k[2]))):
         if len(A) > 1:
             m = np.nanmean(A, axis=0); sd = np.nanstd(A, axis=0, ddof=1) / np.sqrt(len(A)); ok = sd > 0
             fchi += float(np.sum((m[ok] / sd[ok]) ** 2)); fdof += int(ok.sum())
-    n = ",".join(str(len(D[k])) for k in sorted(D))
+    n = ", ".join(str(len(D[k])) for k in sorted(D))
     R.append(dict(key=key, c3=c3, se=se, chi=chi, dof=dof, c3n=c3n, sen=sen, nl=c3nl, ev=ev, eve=eve, evnl=evnl, evb=evb, fchi=fchi, fdof=fdof))
     L.append(f"| {d} | {s} | {c} | {n} | {c3:.4f} ± {se:.4f} | {c3 / se:.1f} | {c3n:.4f} ± {sen:.4f} | {c3nl:.4f} | {ev:+.4f} ± {eve:.4f} | "
              f"{evnl:+.4f} | {evb:+.4f} | {fchi:.0f}/{fdof} |")
@@ -184,11 +184,11 @@ nres = sum(r["c3"] / r["se"] >= 3 for r in C); G.append(f"- c3 resolved (≥ 3σ
 for d in ("8.4", "6.6", None):
     keys = [r["key"] for r in C if d is None or r["key"][0] == d]
     ps = np.linspace(1.0, 3.0, 201); prof = [sum(state_fit(k, law=p)[2] for k in keys) for p in ps]; i = int(np.argmin(prof))
-    inside = ps[np.array(prof) <= prof[i] + 4]; dof = sum(state_fit(k)[3] for k in keys) - 1
+    inside = ps[np.array(prof) <= prof[i] + 3.84]; dof = sum(state_fit(k)[3] for k in keys) - 1
     profn = [sum(state_fit(k, law=p, use0=False)[2] for k in keys if len([q for q in S[k]["odd"] if q > 0]) >= 3) for p in ps]; j = int(np.argmin(profn))
-    insn = ps[np.array(profn) <= profn[j] + 4]
-    G.append(f"- Free exponent ({'all' if d is None else 'd = ' + d}): p = {ps[i]:.2f} (2σ {inside.min():.2f}–{inside.max():.2f}), χ²min {prof[i]:.1f}/{dof}; "
-             f"χ²(p=2) {prof[100]:.1f}, χ²(p=1) {prof[0]:.1f}; without anchor p = {ps[j]:.2f} (2σ {insn.min():.2f}–{insn.max():.2f}).")
+    insn = ps[np.array(profn) <= profn[j] + 3.84]
+    G.append(f"- Free exponent ({'all' if d is None else 'd = ' + d}): p = {ps[i]:.2f} (95% {inside.min():.2f}–{inside.max():.2f}), χ²min {prof[i]:.1f}/{dof}; "
+             f"χ²(p=2) {prof[100]:.1f}, χ²(p=1) {prof[0]:.1f}; without anchor p = {ps[j]:.2f} (95% {insn.min():.2f}–{insn.max():.2f}).")
 T = [r for r in C if np.isfinite(r["nl"])]
 if T:
     x = np.array([r["nl"] for r in T]); y = np.array([r["c3"] for r in T]); e = np.array([r["se"] for r in T])

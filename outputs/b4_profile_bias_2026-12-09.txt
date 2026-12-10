@@ -1,0 +1,50 @@
+S2 d=8.4 sigma=0.025 c=0.6: H 63.9 L 51.0, 8 neutral seeds; cavity within 3 A of a contact plane: biased 27.0% per wall, physical 5.9% per wall
+  salt depletion at the window centre x = 4.58: biased 1.15%, physical 0.35%, bias-only 0.80%; max biased 1.23% at x = 6.14; mid-box biased 0.325%
+  bias-only excluded net charge near the +sigma wall: -9.08e-06 e/A^2 (-0.58% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0048 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00087 kT/e^2 (k_D 0.261, f 0.466)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00060 kT/e^2 (k_D 0.261, f 0.466)
+S2 d=8.4 sigma=0.15 c=0.6: H 63.9 L 51.0, 8 neutral seeds; cavity within 3 A of a contact plane: biased 27.0% per wall, physical 3.3% per wall
+  salt depletion at the window centre x = 4.58: biased 1.15%, physical 0.24%, bias-only 0.92%; max biased 1.24% at x = 6.39; mid-box biased 0.312%
+  bias-only excluded net charge near the +sigma wall: -6.36e-05 e/A^2 (-0.68% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0340 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00084 kT/e^2 (k_D 0.333, f 0.407)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00067 kT/e^2 (k_D 0.333, f 0.407)
+S2 d=6.6 sigma=0.15 c=0.6: H 60.3 L 52.5, 8 neutral seeds; cavity within 3 A of a contact plane: biased 26.7% per wall, physical 3.8% per wall
+  salt depletion at the window centre x = 3.67: biased 0.74%, physical 0.15%, bias-only 0.59%; max biased 0.81% at x = 5.13; mid-box biased 0.193%
+  bias-only excluded net charge near the +sigma wall: -4.37e-05 e/A^2 (-0.47% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0198 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00065 kT/e^2 (k_D 0.394, f 0.421)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00052 kT/e^2 (k_D 0.394, f 0.421)
+S2 d=8.4 sigma=0.15 c=0.03: H 227.4 L 120.8, 8 neutral seeds; cavity within 3 A of a contact plane: biased 3.0% per wall, physical 0.7% per wall
+  salt depletion at the window centre x = 4.58: biased 0.03%, physical 0.01%, bias-only 0.02%; max biased 0.03% at x = 8.38; mid-box biased 0.027%
+  bias-only excluded net charge near the +sigma wall: -1.10e-06 e/A^2 (-0.01% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0006 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00002 kT/e^2 (k_D 0.275, f 0.453)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00001 kT/e^2 (k_D 0.275, f 0.453)
+S2 d=8.4 sigma=0.1 c=0.1: H 132.2 L 86.8, 4 neutral seeds; cavity within 3 A of a contact plane: biased 11.7% per wall, physical 1.7% per wall
+  salt depletion at the window centre x = 4.58: biased 0.18%, physical 0.04%, bias-only 0.14%; max biased 0.20% at x = 6.63; mid-box biased 0.073%
+  bias-only excluded net charge near the +sigma wall: -5.66e-06 e/A^2 (-0.09% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0030 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00013 kT/e^2 (k_D 0.238, f 0.489)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00010 kT/e^2 (k_D 0.238, f 0.489)
+S2 d=6.6 sigma=0.025 c=0.3: H 79.8 L 64.5, 8 neutral seeds; cavity within 3 A of a contact plane: biased 22.0% per wall, physical 4.1% per wall
+  salt depletion at the window centre x = 3.67: biased 0.41%, physical 0.10%, bias-only 0.31%; max biased 0.45% at x = 5.13; mid-box biased 0.108%
+  bias-only excluded net charge near the +sigma wall: -2.80e-06 e/A^2 (-0.18% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0013 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00035 kT/e^2 (k_D 0.194, f 0.597)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00026 kT/e^2 (k_D 0.194, f 0.597)
+S2 d=8.4 sigma=0.15 c=0.6: H 63.9 L 51.0, 8 neutral seeds; cavity within 3 A of a contact plane: biased 27.0% per wall, physical 3.3% per wall
+  salt depletion at the window centre x = 4.58: biased 1.15%, physical 0.24%, bias-only 0.92%; max biased 1.24% at x = 6.39; mid-box biased 0.312%
+  bias-only excluded net charge near the +sigma wall: -6.36e-05 e/A^2 (-0.68% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0340 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00084 kT/e^2 (k_D 0.333, f 0.407)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00067 kT/e^2 (k_D 0.333, f 0.407)
+  NLPB as used                             : c3(z=2,3,4) = 0.00411 0.00399 0.00385; even/z^2 = +0.00680 +0.00824 +0.01005
+  NLPB depletion undone (vs cavity-free)   : c3(z=2,3,4) = 0.00409 0.00397 0.00383; even/z^2 = +0.00617 +0.00763 +0.00945
+  NLPB bias-only undone                    : c3(z=2,3,4) = 0.00410 0.00398 0.00384; even/z^2 = +0.00638 +0.00783 +0.00964
+  change (depletion undone (vs cavity-free)): c3 at z=4 -0.38%, even/z^2 at z=4 -0.00060 kT/e^2
+  change (bias-only undone): c3 at z=4 -0.25%, even/z^2 at z=4 -0.00041 kT/e^2
+S2 d=8.4 sigma=0.025 c=0.6: H 63.9 L 51.0, 8 neutral seeds; cavity within 3 A of a contact plane: biased 27.0% per wall, physical 5.9% per wall
+  salt depletion at the window centre x = 4.58: biased 1.15%, physical 0.35%, bias-only 0.80%; max biased 1.23% at x = 6.14; mid-box biased 0.325%
+  bias-only excluded net charge near the +sigma wall: -9.08e-06 e/A^2 (-0.58% of sigma); dipole bound |dpsi| <~ 4 pi lB |dq| a = 0.0048 kT/e
+  MPB5 even/z^2 change when the depletion is undone (vs cavity-free): -0.00087 kT/e^2 (k_D 0.261, f 0.466)
+  MPB5 even/z^2 change when the depletion is undone (bias only): -0.00060 kT/e^2 (k_D 0.261, f 0.466)
+  NLPB as used                             : c3(z=2,3,4) = 0.00162 0.00154 0.00144; even/z^2 = +0.04783 +0.04735 +0.04672
+  NLPB depletion undone (vs cavity-free)   : c3(z=2,3,4) = 0.00162 0.00153 0.00144; even/z^2 = +0.04718 +0.04671 +0.04610
+  NLPB bias-only undone                    : c3(z=2,3,4) = 0.00162 0.00153 0.00144; even/z^2 = +0.04747 +0.04699 +0.04638
+  change (depletion undone (vs cavity-free)): c3 at z=4 -0.19%, even/z^2 at z=4 -0.00062 kT/e^2
+  change (bias-only undone): c3 at z=4 -0.06%, even/z^2 at z=4 -0.00035 kT/e^2
