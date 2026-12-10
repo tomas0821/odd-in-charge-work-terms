@@ -10,7 +10,8 @@ Archived on Zenodo from the GitHub repository https://github.com/tomas0821/odd-i
 
 Changes in 1.1 (pre-submission review, 2026-12-09): new check scripts and their outputs (listed below); corrected labels and
 interval definitions in `S4_analyse.py` and `S4_frumkin.py` (no number changes); `make_tables.py` writes the revised
-Supplementary Material; `pilot/prescreen/` (GC-profile NLPB values) is now included.
+Supplementary Material; `pilot/prescreen/` (GC-profile NLPB values) is now included; the model figure (Figure 1:
+`snapshot.py`, `make_snapshot_figure.py`, `pilot/snapshots/`) is new.
 
 Licences:
 - code (`pilot/*.py`): MIT, see `LICENSE`;
@@ -43,7 +44,10 @@ Python 3.12 with numpy 2.5, numba 0.68, scipy 1.18 and matplotlib 3.11. Run the 
     python S4_analyse.py        # per-state fits and shares; writes S4_RESULTS.md and S4_states.pkl (a copy is included)
     python S4_frumkin.py        # kinetic factors, Frumkin–Petrii slopes; writes S4_FRUMKIN.md
     python make_tables.py       # Table 1 and the Supplementary Material (../manuscript/)
-    python make_figures.py      # Figures 1–5 (../figures/)
+    python make_figures.py      # Figures 2–6 (../figures/fig1–fig5)
+    # Figure 1 (model): configurations, then the OVITO render (OVITO 3.17 Python module, e.g. pip install ovito)
+    python snapshot.py 11 4000  # writes snapshots/snapshot_attr.npz, snapshot_rep.npz (copies included)
+    python make_snapshot_figure.py   # ../figures/fig0_model_snapshot.pdf
     python make_graphical_abstract.py
     # checks added in 1.1 (outputs in ../outputs/*_2026-12-09.txt)
     python e2_linear.py > e2_linear.txt && python e2_compare.py e2_linear.txt && python e2_extra.py e2_linear.txt

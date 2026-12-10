@@ -1,4 +1,4 @@
-"""Manuscript figures (figures/fig1-5.pdf/.png). Run from pilot/ with the edlmc venv after S4_analyse.py.
+"""Manuscript figures 2-6 (figures/fig1-5.pdf/.png; Figure 1 is make_snapshot_figure.py). Run from pilot/ with the edlmc venv after S4_analyse.py.
 Reuses the S4 extraction, pooled errors and fits by executing S4_frumkin.py (which executes the S4_analyse.py header)."""
 import io, contextlib, re, math, glob, os
 import numpy as np
